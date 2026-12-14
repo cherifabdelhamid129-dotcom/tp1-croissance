@@ -21,3 +21,4 @@ jupyter lab  # (ouvrir notebooks/analyse_croissance.ipynb)
 Code : MIT — Données : CC-BY 4.0
 
 ![Courbes de croissance](results/courbes_croissance.png)
+Seuil statistique : a = 0.05
